@@ -1,0 +1,10 @@
+__pycache__/
+node_modules/
+.env
+*.pth
+*.DS_Store
+training/data/
+backend/checkpoints/
+.pytest_cache/
+venv/
+learning/
